@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blood Donation Dashboard - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+  <style>
+    /* Extra styling for Home page */
+    .hero {
+      background: linear-gradient(135deg, #ff416c, #ff4b2b);
+      background-image: ;
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+      border-radius: 15px;
+      margin-bottom: 40px;
+      animation: fadeIn 1.2s ease;
+    }
+    
+    .hero h1 {
+      font-size: 2.8em;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      font-size: 1.2em;
+      max-width: 700px;
+      margin: auto;
+    }
+    .card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+    .card h3 {
+      color: #ff4b2b;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .card-icon {
+      font-size: 24px;
+      color: #ff4b2b;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h2>Blood Donation Dashboard</h2>
+    <nav>
+      <a href="index.html">Index</a>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="donate.html">Donate</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="container">
+    <div class="hero">
+      <h1>🩸 Welcome to Blood Donation Dashboard</h1>
+      <p>Your one-stop solution for blood donation management. Together, we can save lives!</p>
+    </div>
+
+   
+
+    <!-- Call to Action -->
+    <div class="card text-center">
+      <h3><i class="fas fa-rocket card-icon"></i> Ready to Make a Difference?</h3>
+      <p>Join our community of heroes and start saving lives today.</p>
+      <a href="donate.html" class="btn-gradient">🚀 Become a Donor</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Blood Donation Dashboard | Designed with ❤️</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sidebar Menu</title>
+
+    <!-- Icons (FontAwesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f1f1;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 250px;
+            height: 100vh;
+            background: linear-gradient(to bottom, #ff6a60, #d62828);
+            padding: 25px 20px;
+            border-radius: 0 18px 18px 0;
+            box-shadow: 4px 0 12px rgba(0,0,0,0.2);
+        }
+
+        .sidebar a {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: white;
+            padding: 14px;
+            margin-bottom: 15px;
+            background: rgba(255, 255, 255, 0.20);
+            border-radius: 12px;
+            font-size: 17px;
+            transition: 0.3s;
+        }
+
+        .sidebar a:hover {
+            background: rgba(255, 255, 255, 0.35);
+            transform: translateX(6px);
+        }
+
+        .sidebar a i {
+            font-size: 20px;
+        }
+
+        h2 {
+            color: white;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="sidebar">
+
+        <h2>Admin Panel</h2>
+
+        <a href="dashboard.html">
+            <i class="fa-solid fa-gauge-high"></i> Dashboard
+        </a>
+
+        <a href="add_donor.html">
+            <i class="fa-solid fa-user-plus"></i> Add Donor
+        </a>
+
+        <a href="donor_list.html">
+            <i class="fa-solid fa-users"></i> Donor List
+        </a>
+
+        <a href="contact_queries.html">
+            <i class="fa-solid fa-envelope-open-text"></i> Contact Queries
+        </a>
+
+        <a href="manage_pages.html">
+            <i class="fa-solid fa-file-lines"></i> Manage Pages
+        </a>
+
+        <a href="update_contact.html">
+            <i class="fa-solid fa-id-card"></i> Update Contact Info
+        </a>
+
+    </div>
+
+</body>
+</html>

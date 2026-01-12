@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidebar Menu</title>
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        /* SIDEBAR */
+        .sidebar {
+            width: 240px;
+            height: 100vh;
+            background: linear-gradient(to bottom, #ff6a60, #d62828);
+            padding: 25px 18px;
+            position: fixed;
+            left: 0;
+            top: 0;
+            border-radius: 0 18px 18px 0;
+            box-shadow: 4px 0 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .sidebar h2 {
+            color: white;
+            text-align: center;
+            margin-bottom: 35px;
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+
+        .sidebar a {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: white;
+            padding: 14px;
+            background: rgba(255, 255, 255, 0.18);
+            margin-bottom: 15px;
+            border-radius: 12px;
+            font-size: 17px;
+            transition: 0.3s;
+        }
+
+        .sidebar a:hover {
+            background: rgba(255, 255, 255, 0.35);
+            transform: translateX(8px);
+        }
+
+        .sidebar a i {
+            font-size: 20px;
+        }
+
+        /* MAIN CONTENT */
+        .content {
+            margin-left: 260px;
+            padding: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+        <h2>Admin Panel</h2>
+
+        <a href="dashboard.html">
+            <i class="fa-solid fa-gauge-high"></i>
+            Dashboard
+        </a>
+
+        <a href="add_donor.html">
+            <i class="fa-solid fa-user-plus"></i>
+            Add Donor
+        </a>
+
+        <a href="donor_list.html">
+            <i class="fa-solid fa-users"></i>
+            Donor List
+        </a>
+
+        <a href="contact_queries.html">
+            <i class="fa-solid fa-envelope-open-text"></i>
+            Contact Queries
+        </a>
+
+        <a href="manage_pages.html">
+            <i class="fa-solid fa-file-lines"></i>
+            Manage Pages
+        </a>
+
+        <a href="update_contact.html">
+            <i class="fa-solid fa-id-card"></i>
+            Update Contact Info
+        </a>
+    </div>
+
+    <!-- Example page content -->
+    <div class="content">
+        <h1>Welcome to Admin Panel</h1>
+        <p>This is example content. You can replace this with your dashboard content.</p>
+    </div>
+
+</body>
+</html>

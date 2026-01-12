@@ -1,0 +1,86 @@
+<?php
+include 'conn.php';
+
+$query = "SELECT * FROM contact_query ORDER BY id DESC";
+$result = mysqli_query($conn, $query);
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>All Contact Queries</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+
+  <style>
+    body {
+      background: linear-gradient(90deg, #ff9800, #ffeb3b);
+      font-family: 'Segoe UI', sans-serif;
+      padding: 40px;
+    }
+    .table-box {
+      max-width: 900px;
+      margin: auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #b71c1c;
+      font-weight: bold;
+    }
+    th {
+      background-color: #f44336;
+      color: white;
+      text-align: center;
+    }
+    td {
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<div class="table-box">
+  <h2>All Contact Queries</h2>
+
+  <table class="table table-bordered">
+    <thead>
+      <tr>
+        <th>S.No.</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Message</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <?php
+      if (mysqli_num_rows($result) > 0) {
+        $i = 1;
+        while ($row = mysqli_fetch_assoc($result)) {
+          echo "<tr>
+                  <td>{$i}</td>
+                  <td>{$row['query_name']}</td>
+                  <td>{$row['query_mail']}</td>
+                  <td>{$row['query_message']}</td>
+                  <td>Pending</td>
+                </tr>";
+          $i++;
+        }
+      } else {
+        echo "<tr><td colspan='5'>No queries found.</td></tr>";
+      }
+      ?>
+    </tbody>
+  </table>
+</div>
+
+</body>
+</html>

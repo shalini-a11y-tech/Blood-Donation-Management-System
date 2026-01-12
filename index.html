@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blood Donation Dashboard - Index</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+  <style>
+    /* Extra styling for Index page */
+    .hero {
+      background: linear-gradient(135deg, #ff416c, #ff4b2b);
+      color: #fff;
+      text-align: center;
+      padding: 70px 20px;
+      border-radius: 15px;
+      margin-bottom: 40px;
+      animation: fadeIn 1.2s ease;
+    }
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      font-size: 1.2em;
+      max-width: 700px;
+      margin: auto;
+    }
+    .card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+    .card h3 {
+      color: #ff4b2b;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .card-icon {
+      font-size: 24px;
+      color: #ff4b2b;
+    }
+    .btn-gradient {
+      background: linear-gradient(45deg, #ff416c, #ff4b2b);
+      color: #fff;
+      font-weight: bold;
+      border-radius: 30px;
+      padding: 12px 40px;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 16px;
+      text-decoration: none;
+      display: inline-block;
+      margin-top: 15px;
+    }
+    .btn-gradient:hover {
+      background: linear-gradient(45deg, #ff4b2b, #ff416c);
+      transform: scale(1.05);
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h2>Blood Donation Dashboard</h2>
+    <nav>
+      <a href="index.html">Index</a>
+      <a href="home.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="donate.html">Donate</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <div class="container">
+    <div class="hero">
+      <h1>🩸 Welcome to Blood Donation Dashboard</h1>
+      <p>This platform helps connect donors and recipients to save lives. Together, we can make a difference!</p>
+    </div>
+
+    <!-- Features -->
+    <div class="card">
+      <h3><i class="fas fa-users card-icon"></i> Connect Donors & Recipients</h3>
+      <p>Our platform bridges the gap between those who want to donate blood and those in need.</p>
+    </div>
+
+    <div class="card">
+      <h3><i class="fas fa-shield-alt card-icon"></i> Safe & Secure</h3>
+      <p>We ensure donor information is handled with care and recipients get timely support.</p>
+    </div>
+
+    <div class="card text-center">
+      <h3><i class="fas fa-rocket card-icon"></i> Get Started</h3>
+      <p>Join our mission to save lives through blood donation.</p>
+      <a href="donate.html" class="btn-gradient">🚀 Become a Donor</a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Blood Donation Dashboard | Designed with ❤️</p>
+  </footer>
+</body>
+</html>
